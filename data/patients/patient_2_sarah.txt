@@ -1,0 +1,10 @@
+Patient Name: Sarah Jenkins
+Policy ID: PS_001
+Member Since: 2025-06-01
+Current Date: 2026-01-17
+Procedure Requested: Cataract Surgery
+Clinical History:
+Patient complains of blurred vision in the right eye.
+Diagnosed with early-stage cataract.
+Ophthalmologist recommends Phacoemulsification.
+Patient is diabetic but controlled.

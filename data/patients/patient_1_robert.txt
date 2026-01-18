@@ -1,0 +1,11 @@
+Patient Name: Robert Chen
+Policy ID: AH_001
+Member Since: 2024-06-01
+Current Date: 2026-01-17
+Procedure Requested: Tonsillectomy
+Clinical History:
+Patient reports recurrent chronic tonsillitis.
+Diagnosed with enlarged tonsils affecting breathing.
+Conservative treatment with antibiotics has been ineffective.
+Surgery (Tonsillectomy) is recommended.
+Pre-op assessment is clear.

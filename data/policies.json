@@ -1,0 +1,104 @@
+[
+    {
+        "policy_name": "Acme Health Secure",
+        "policy_id": "AH_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 30,
+                "description": "No cover for illness in first 30 days"
+            },
+            "specific_diseases": {
+                "1_year": [
+                    "Hernia",
+                    "Hydrocele",
+                    "Piles",
+                    "Fistula",
+                    "Tonsillectomy",
+                    "Gastric Ulcer"
+                ],
+                "2_years": [
+                    "Cataract",
+                    "Hysterectomy",
+                    "Joint Replacement",
+                    "Prostatic Hypertrophy",
+                    "Spondylitis"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 48,
+                "description": "Covered after 48 months of continuous coverage"
+            }
+        },
+        "exclusions": [
+            "Obesity treatment (unless BMI > 40 + comorbidities)",
+            "Cosmetic Surgery",
+            "Refractive Error correction (< 7.5 diopters)",
+            "Self-inflicted injuries",
+            "Alcohol/Drug abuse treatment"
+        ]
+    },
+    {
+        "policy_name": "Global Care Elite",
+        "policy_id": "GC_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 30,
+                "description": "No cover for illness in first 30 days"
+            },
+            "specific_diseases": {
+                "24_months": [
+                    "Stones",
+                    "Tumors",
+                    "Cataract",
+                    "Hernia",
+                    "Hysterectomy",
+                    "Joint Replacement",
+                    "Spondylitis"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 48,
+                "description": "Covered after 48 months of continuous coverage"
+            }
+        },
+        "exclusions": [
+            "Cosmetic Surgery",
+            "Experimental treatment",
+            "Obesity treatment",
+            "Self-inflicted injuries"
+        ]
+    },
+    {
+        "policy_name": "Prime Shield Cover",
+        "policy_id": "PS_001",
+        "waiting_periods": {
+            "initial_illness": {
+                "days": 30,
+                "description": "No cover for illness in first 30 days"
+            },
+            "specific_diseases": {
+                "24_months": [
+                    "Benign Tumours",
+                    "Cataract",
+                    "Hernia",
+                    "Hydrocele",
+                    "Piles",
+                    "Fistula",
+                    "Spondylitis"
+                ],
+                "36_months": [
+                    "Joint Replacement"
+                ]
+            },
+            "pre_existing_diseases": {
+                "months": 36,
+                "description": "Covered after 36 months of continuous coverage"
+            }
+        },
+        "exclusions": [
+            "Cosmetic Surgery",
+            "Refractive Error (< 7.5 diopters)",
+            "Maternity (unless add-on purchased)"
+        ]
+    }
+]

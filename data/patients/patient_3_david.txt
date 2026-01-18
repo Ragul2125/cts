@@ -1,0 +1,11 @@
+Patient Name: David Miller
+Policy ID: GC_001
+Member Since: 2020-01-01
+Current Date: 2026-01-17
+Procedure Requested: Liposuction
+Clinical History:
+Patient desires body contouring.
+Consulted for abdominal fat reduction via Liposuction.
+BMI is 28 (Overweight, not Obese).
+No medical necessity stated explicitly.
+Strictly for cosmetic improvement.
